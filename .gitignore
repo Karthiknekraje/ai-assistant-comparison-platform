@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+data/metrics.db
+logs/
+evaluation/*.pdf
+*.db
+.vscode/
+.idea/
